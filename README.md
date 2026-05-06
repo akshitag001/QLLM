@@ -96,4 +96,4 @@ This project is for benchmarking and research purposes.
 
 ---
 
-**Developed with ❤️ for the Quantum AI Community.**
+
