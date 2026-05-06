@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is quantum error correction?",
+    "reference_answer": "Quantum error correction is a set of techniques used to protect quantum information from errors due to decoherence and other quantum noise by encoding the information in multiple physical qubits."
+  },
+  {
+    "question": "What is a qubit?",
+    "reference_answer": "A qubit, or quantum bit, is the basic unit of quantum information, analogous to the classical bit, but capable of representing a 0, 1, or a superposition of both."
+  },
+  {
+    "question": "What is quantum entanglement?",
+    "reference_answer": "Quantum entanglement is a physical phenomenon that occurs when pairs or groups of particles are generated or interact in ways such that the quantum state of each particle cannot be described independently of the state of the others."
+  },
+  {
+    "question": "What is Shor's algorithm?",
+    "reference_answer": "Shor's algorithm is a quantum computer algorithm for finding the prime factors of an integer, which runs exponentially faster than the best-known classical factoring algorithm."
+  },
+  {
+    "question": "What is decoherence in quantum systems?",
+    "reference_answer": "Decoherence is the loss of quantum coherence, representing the process by which a quantum system loses its quantum properties due to interaction with the environment."
+  },
+  {
+    "question": "What does a Hadamard gate do?",
+    "reference_answer": "A Hadamard gate is a single-qubit operation that creates an equal superposition of the two basis states |0> and |1>."
+  },
+  {
+    "question": "What is a quantum Hamiltonian?",
+    "reference_answer": "A quantum Hamiltonian is an operator corresponding to the total energy of that system, which dictates the time evolution of the quantum state."
+  },
+  {
+    "question": "What is randomized benchmarking?",
+    "reference_answer": "Randomized benchmarking is an experimental technique used to estimate the average error rate of quantum gate operations in a quantum processor."
+  },
+  {
+    "question": "What is the no-cloning theorem?",
+    "reference_answer": "The no-cloning theorem states that it is impossible to create an identical copy of an arbitrary unknown quantum state."
+  },
+  {
+    "question": "What are Pauli matrices?",
+    "reference_answer": "Pauli matrices are a set of three 2x2 complex matrices that represent the observable observables for the spin of a spin-1/2 particle in three spatial directions."
+  }
+]

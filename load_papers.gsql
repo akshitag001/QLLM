@@ -1,0 +1,2 @@
+USE GRAPH MyGraph
+RUN LOADING JOB load_documents_content_json USING DocumentContent="/home/tigergraph/tigergraph/data/quantum_papers.jsonl"

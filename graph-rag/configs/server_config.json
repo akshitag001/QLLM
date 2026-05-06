@@ -1,0 +1,55 @@
+{
+  "db_config": {
+    "hostname": "http://tigergraph",
+    "restppPort": "9000",
+    "gsPort": "14240",
+    "username": "tigergraph",
+    "password": "tigergraph",
+    "getToken": false,
+    "default_timeout": 300,
+    "default_mem_threshold": 5000,
+    "default_thread_limit": 8
+  },
+  "graphrag_config": {
+    "reuse_embedding": true,
+    "chunker": "markdown",
+    "ecc": "http://graphrag-ecc:8001",
+    "load_batch_size": 1,
+    "upsert_delay": 5,
+    "default_concurrency": 1,
+    "chat_history_api": "http://chat-history:8002",
+    "chunker_config": {
+      "chunk_size": 2000,
+      "overlap_size": 200
+    }
+  },
+  "llm_config": {
+    "token_limit": 0,
+    "authentication_configuration": {
+      "GOOGLE_API_KEY": "AIzaSyAD7bWG-4IkcEqZS4rZNu3qBQ07DkCmOtU"
+    },
+    "embedding_service": {
+      "embedding_model_service": "genai",
+      "model_name": "models/gemini-embedding-001",
+      "dimensions": 768
+    },
+    "completion_service": {
+      "llm_service": "genai",
+      "llm_model": "models/gemini-2.0-flash",
+      "model_kwargs": {
+        "temperature": 0
+      },
+      "prompt_path": "./common/prompts/google_gemini/"
+    }
+  },
+  "chat_config": {
+    "apiPort": "8002",
+    "dbPath": "chats.db",
+    "dbLogPath": "db.log",
+    "logPath": "requestLogs.jsonl",
+    "conversationAccessRoles": [
+      "superuser",
+      "globaldesigner"
+    ]
+  }
+}

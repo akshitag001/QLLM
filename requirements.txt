@@ -1,0 +1,12 @@
+arxiv
+pymupdf
+sentence-transformers
+chromadb
+google-generativeai
+streamlit
+bert-score
+tiktoken
+requests
+python-dotenv
+pandas
+numpy
